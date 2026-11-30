@@ -4,7 +4,7 @@ I design and develop scalable solutions for logistics, Fintech, e-commerce, and 
 
 ## 👀 What I’m About
 - Crafting efficient, maintainable code with a focus on minimizing technical debt.
-- Building tools like [`Quitenoisemaker\ShippingTracker`](https://github.com/Quitenoisemaker/ShippingTracker), a Laravel package for real-time shipment tracking and webhook handling.
+- Building tools like [`Quitenoisemaker\ShippingTracker`]([https://github.com/Quitenoisemaker/ShippingTracker](https://github.com/quitenoisemaker/shipping-tracker)), a Laravel package for real-time shipment tracking and webhook handling.
 - Sharing insights on [LinkedIn](https://www.linkedin.com/in/samsonojugo) and [Medium](https://medium.com/@samsonojugo) about PHP, Laravel, and software engineering best practices.
 
 ## 💞️ Let’s Collaborate
